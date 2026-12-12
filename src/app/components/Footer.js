@@ -1,5 +1,5 @@
 import Link from "next/link";
-const REG = { california: "", florida: "", washington: "" };
+
 
 const links = [
   ["/about", "About"],
@@ -13,13 +13,6 @@ const links = [
 ];
 
 export default function Footer() {
-  const details = [
-    ...Object.values(BUSINESS),
-    REG.california && `CST ${REG.california}`,
-    REG.florida && `Fla. Seller of Travel Reg. No. ${REG.florida}`,
-    REG.washington && `Washington Seller of Travel No. ${REG.washington}`,
-  ].filter(Boolean);
-
   return (
     <footer className="bg-gray-950 py-12 text-white">
       <div className="mx-auto max-w-7xl px-6">
@@ -35,14 +28,6 @@ export default function Footer() {
             </Link>
           ))}
         </nav>
-
-        {details.length > 0 && (
-          <address className="mt-6 space-y-1 text-sm not-italic text-gray-300">
-            {details.map((d) => (
-              <p key={d}>{d}</p>
-            ))}
-          </address>
-        )}
 
         <p className="mt-6 max-w-3xl text-sm leading-6 text-gray-400">
           We are an independent travel service, not a government agency, and we
