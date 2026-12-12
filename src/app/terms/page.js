@@ -1,9 +1,4 @@
 import Link from "next/link";
-
-// Sirf asli details bharein.
-const UPDATED = ""; // jis din terms final karein
-const GOVERNING_LAW = ""; // jaise aapke legal advisor batayein
-
 const sections = [
   ["About us", "HolidayPackages is an independent travel service offering vacation packages and planning help for US travelers. We are not a government agency or an airline."],
   ["Quotes and booking", "Website listings are not a confirmed booking. We send a written quote with the total price, inclusions, exclusions and cancellation terms. A booking is confirmed only after you accept the quote, pay as stated in it and receive our written confirmation."],
@@ -22,7 +17,6 @@ export default function Terms() {
       <header className="bg-gradient-to-br from-sky-950 via-blue-900 to-cyan-800 px-6 py-20 text-center text-white">
         <h1 className="text-4xl font-extrabold md:text-6xl">Terms &amp; Conditions</h1>
         <p className="mt-5 text-lg text-white/90">Please read these before booking a vacation package.</p>
-        {UPDATED && <p className="mt-3 text-sm text-white/80">Last updated: {UPDATED}</p>}
       </header>
 
       <div className="mx-auto max-w-3xl space-y-6 px-6 py-16">
@@ -34,13 +28,7 @@ export default function Terms() {
             </h2>
             <p className="mt-4 leading-8 text-gray-700">{text}</p>
           </section>
-        ))}
-
-        {GOVERNING_LAW && (
-          <p className="leading-8 text-gray-700">These terms are governed by the laws of {GOVERNING_LAW}.</p>
-        )}
-
-        
+        ))}    
       </div>
     </main>
   );

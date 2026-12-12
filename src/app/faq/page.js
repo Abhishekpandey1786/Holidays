@@ -1,6 +1,4 @@
 import Link from "next/link";
-
-// Har jawab aapke asli process aur policy se match hona chahiye.
 const faqs = [
   {
     q: "How can I book a vacation package?",

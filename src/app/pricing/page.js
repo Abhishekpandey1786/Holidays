@@ -1,7 +1,4 @@
 import Link from "next/link";
-
-// IMPORTANT: publish se pehle har price, inclusion aur exclusion confirm karein.
-// Ye home page se exactly match hone chahiye.
 const INCLUDED = [
   "Hotel stay (twin sharing)",
   "Daily breakfast",
