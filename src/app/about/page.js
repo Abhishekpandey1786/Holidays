@@ -1,6 +1,5 @@
 import Link from "next/link";
 
-// Sirf asli details bharein. Khali field page par nahi dikhegi.
 const BUSINESS = {
   "Business name": "HolidayPackages",
   Email: "info@holidaypackages.com",

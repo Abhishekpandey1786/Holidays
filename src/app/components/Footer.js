@@ -1,7 +1,4 @@
 import Link from "next/link";
-
-// Sirf asli details bharein. Khali field nahi dikhegi.
-const BUSINESS = { name: "", address: "", phone: "", email: "" };
 const REG = { california: "", florida: "", washington: "" };
 
 const links = [
